@@ -1,0 +1,40 @@
+.demoSection {
+  margin-top: 160px;
+  padding: 40px 20px;
+  position: relative;
+}
+
+.demoDescription {
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--theme-secondary);
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-shadow: 0 0 8px var(--theme-glow);
+}
+
+.demoContainer {
+  position: relative;
+  width: 500px;
+  height: 500px;
+  margin: 0 auto;
+  border: 2px dashed var(--theme-primary);
+  border-radius: 8px;
+  padding: 0;
+  background: rgba(20, 30, 50, 0.3);
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+:global(.app[data-theme='empire']) .demoContainer {
+  border-color: var(--theme-primary);
+  background: rgba(30, 10, 10, 0.3);
+}
+
+.demoDropdownWrapper {
+  position: relative;
+  z-index: 1;
+}

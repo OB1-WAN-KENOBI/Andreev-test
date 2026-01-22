@@ -1,0 +1,91 @@
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 2px solid var(--theme-primary);
+  border-radius: 4px;
+  background: var(--theme-primary-08);
+  cursor: pointer;
+  transition: border-color 0.3s ease, background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+  color: var(--theme-secondary);
+  box-shadow:
+    0 0 8px var(--theme-glow-light),
+    0 0 15px var(--theme-primary-15),
+    inset 0 0 8px var(--theme-shadow-inset-light);
+  position: relative;
+  overflow: hidden;
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 600;
+}
+
+.button::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--theme-glow-light), transparent);
+  transform: translate(-50%, -50%);
+  transition: width 0.4s ease, height 0.4s ease;
+}
+
+.button::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg,
+      transparent 30%,
+      var(--theme-secondary-08) 50%,
+      transparent 70%);
+  transform: rotate(45deg);
+  transition: transform 0.6s ease, opacity 0.3s ease;
+  opacity: 0;
+}
+
+.button:hover {
+  background: var(--theme-primary-12);
+  border-color: var(--theme-secondary);
+  color: var(--theme-secondary);
+  box-shadow:
+    0 0 15px var(--theme-shadow-medium),
+    0 0 30px var(--theme-shadow-light),
+    0 0 45px var(--theme-primary-15),
+    inset 0 0 15px var(--theme-shadow-inset-medium);
+  transform: scale(1.05);
+  transition: border-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), color 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1), transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.button:hover::before {
+  width: 120%;
+  height: 120%;
+}
+
+.button:hover::after {
+  opacity: 1;
+  transform: rotate(45deg) translate(100%, 100%);
+}
+
+.button:active {
+  background: var(--theme-primary-20);
+  border-color: var(--theme-primary);
+  transform: scale(0.97);
+  box-shadow:
+    0 0 12px var(--theme-shadow-strong),
+    inset 0 0 12px var(--theme-primary-20);
+}
+
+.button svg {
+  width: 20px;
+  height: 20px;
+  filter: drop-shadow(0 0 3px var(--theme-glow-strong)) drop-shadow(0 0 6px var(--theme-secondary-40));
+  position: relative;
+  z-index: 1;
+  transition: filter 0.3s ease;
+}

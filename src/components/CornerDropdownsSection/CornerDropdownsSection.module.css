@@ -1,0 +1,31 @@
+.cornerDropdowns {
+  position: relative;
+  width: 100%;
+  height: calc(100vh - 80px);
+  min-height: 600px;
+  margin-bottom: 40px;
+}
+
+.cornerDropdown {
+  position: absolute;
+}
+
+.cornerTopLeft {
+  top: 20px;
+  left: 20px;
+}
+
+.cornerTopRight {
+  top: 20px;
+  right: 20px;
+}
+
+.cornerBottomLeft {
+  bottom: 20px;
+  left: 20px;
+}
+
+.cornerBottomRight {
+  bottom: 20px;
+  right: 20px;
+}

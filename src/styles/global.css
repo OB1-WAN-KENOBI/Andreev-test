@@ -1,0 +1,210 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: 'Rajdhani', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: #c8e6ff;
+  background-color: #000000;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Тема повстанцев (Оби-Ван) */
+  --theme-primary: #4a9eff;
+  --theme-secondary: #6bb6ff;
+  --theme-text-bright: #d4e8ff;
+  --theme-glow: rgba(74, 158, 255, 0.4);
+
+  /* RGB значения для использования с прозрачностью */
+  --theme-primary-rgb: 74, 158, 255;
+  --theme-secondary-rgb: 107, 182, 255;
+
+  /* Прозрачные цвета для фонов и эффектов */
+  --theme-bg-primary: rgba(20, 30, 50, 0.98);
+  --theme-bg-secondary: rgba(30, 50, 80, 0.98);
+  --theme-bg-hover: rgba(40, 70, 110, 0.4);
+  --theme-bg-active: rgba(50, 90, 140, 0.5);
+  --theme-shadow-light: rgba(74, 158, 255, 0.25);
+  --theme-shadow-medium: rgba(74, 158, 255, 0.4);
+  --theme-shadow-strong: rgba(74, 158, 255, 0.5);
+  --theme-shadow-inset: rgba(74, 158, 255, 0.12);
+  --theme-shadow-inset-light: rgba(74, 158, 255, 0.08);
+  --theme-shadow-inset-medium: rgba(74, 158, 255, 0.15);
+  --theme-glow-light: rgba(74, 158, 255, 0.3);
+  --theme-glow-medium: rgba(74, 158, 255, 0.5);
+  --theme-glow-strong: rgba(74, 158, 255, 0.7);
+  --theme-shadow-active: rgba(107, 182, 255, 0.35);
+
+  /* Дополнительные прозрачные цвета для градиентов и эффектов */
+  --theme-primary-08: rgba(74, 158, 255, 0.08);
+  --theme-primary-12: rgba(74, 158, 255, 0.12);
+  --theme-primary-15: rgba(74, 158, 255, 0.15);
+  --theme-primary-20: rgba(74, 158, 255, 0.2);
+  --theme-primary-25: rgba(74, 158, 255, 0.25);
+  --theme-secondary-08: rgba(107, 182, 255, 0.08);
+  --theme-secondary-25: rgba(107, 182, 255, 0.25);
+  --theme-secondary-40: rgba(107, 182, 255, 0.4);
+  --theme-secondary-50: rgba(107, 182, 255, 0.5);
+  --theme-secondary-60: rgba(107, 182, 255, 0.6);
+  --theme-secondary-70: rgba(107, 182, 255, 0.7);
+  --theme-secondary-80: rgba(107, 182, 255, 0.8);
+  --theme-secondary-90: rgba(107, 182, 255, 0.9);
+
+  transition: background-color 0.8s ease, color 0.8s ease;
+}
+
+:root[data-theme='empire'] {
+  /* Тема империи */
+  --theme-primary: #dc2626;
+  --theme-secondary: #ef4444;
+  --theme-text-bright: #ffffff;
+  --theme-glow: rgba(220, 38, 38, 0.4);
+
+  /* RGB значения для использования с прозрачностью */
+  --theme-primary-rgb: 220, 38, 38;
+  --theme-secondary-rgb: 239, 68, 68;
+
+  /* Прозрачные цвета для фонов и эффектов */
+  --theme-bg-primary: rgba(30, 10, 10, 0.98);
+  --theme-bg-secondary: rgba(50, 20, 20, 0.98);
+  --theme-bg-hover: rgba(70, 30, 30, 0.4);
+  --theme-bg-active: rgba(90, 40, 40, 0.5);
+  --theme-shadow-light: rgba(220, 38, 38, 0.25);
+  --theme-shadow-medium: rgba(220, 38, 38, 0.4);
+  --theme-shadow-strong: rgba(220, 38, 38, 0.5);
+  --theme-shadow-inset: rgba(220, 38, 38, 0.12);
+  --theme-shadow-inset-light: rgba(220, 38, 38, 0.08);
+  --theme-shadow-inset-medium: rgba(220, 38, 38, 0.15);
+  --theme-glow-light: rgba(220, 38, 38, 0.3);
+  --theme-glow-medium: rgba(220, 38, 38, 0.5);
+  --theme-glow-strong: rgba(220, 38, 38, 0.7);
+  --theme-shadow-active: rgba(239, 68, 68, 0.35);
+
+  /* Дополнительные прозрачные цвета для градиентов и эффектов */
+  --theme-primary-08: rgba(220, 38, 38, 0.08);
+  --theme-primary-12: rgba(220, 38, 38, 0.12);
+  --theme-primary-15: rgba(220, 38, 38, 0.15);
+  --theme-primary-20: rgba(220, 38, 38, 0.2);
+  --theme-primary-25: rgba(220, 38, 38, 0.25);
+  --theme-secondary-08: rgba(239, 68, 68, 0.08);
+  --theme-secondary-25: rgba(239, 68, 68, 0.25);
+  --theme-secondary-40: rgba(239, 68, 68, 0.4);
+  --theme-secondary-50: rgba(239, 68, 68, 0.5);
+  --theme-secondary-60: rgba(239, 68, 68, 0.6);
+  --theme-secondary-70: rgba(239, 68, 68, 0.7);
+  --theme-secondary-80: rgba(239, 68, 68, 0.8);
+  --theme-secondary-90: rgba(239, 68, 68, 0.9);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: radial-gradient(ellipse at bottom, #1B2735 0%, #090A0F 100%);
+  overflow-x: hidden;
+  position: relative;
+  overflow-y: auto;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+button {
+  font-family: 'Rajdhani', 'Orbitron', sans-serif;
+  font-weight: 500;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Движущиеся звезды - глобальные стили для элементов по ID */
+#stars,
+#stars2,
+#stars3 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+#stars {
+  width: 1px;
+  height: 1px;
+  background: transparent;
+  animation: animStar 50s linear infinite;
+}
+
+#stars::after {
+  content: ' ';
+  position: absolute;
+  top: 2000px;
+  width: 1px;
+  height: 1px;
+  background: transparent;
+  box-shadow: var(--stars-shadow, none);
+}
+
+#stars2 {
+  width: 2px;
+  height: 2px;
+  background: transparent;
+  animation: animStar 100s linear infinite;
+}
+
+#stars2::after {
+  content: ' ';
+  position: absolute;
+  top: 2000px;
+  width: 2px;
+  height: 2px;
+  background: transparent;
+  box-shadow: var(--stars2-shadow, none);
+}
+
+#stars3 {
+  width: 3px;
+  height: 3px;
+  background: transparent;
+  animation: animStar 150s linear infinite;
+}
+
+#stars3::after {
+  content: ' ';
+  position: absolute;
+  top: 2000px;
+  width: 3px;
+  height: 3px;
+  background: transparent;
+  box-shadow: var(--stars3-shadow, none);
+}
+
+@keyframes animStar {
+  from {
+    transform: translateY(0px);
+  }
+
+  to {
+    transform: translateY(-2000px);
+  }
+}
